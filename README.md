@@ -69,3 +69,7 @@ Pipe-delimited (`|`) plain-text files allow names with spaces while remaining ea
 4. **Generate Bill** — Look up a booking by Room Number or Booking ID and print a formatted invoice.
 5. **View All Bookings** — Display all persisted booking records loaded from `bookings.txt`.
 6. **Exit System** — Exit the application cleanly.
+
+## Author
+
+- **Dineshkumar M** — [GitHub (@dinesh37518)](https://github.com/dinesh37518)

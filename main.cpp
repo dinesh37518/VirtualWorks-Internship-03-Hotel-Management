@@ -1,3 +1,8 @@
+// ============================================================
+// Project : Hotel Management System (VirtualWorks Task 3)
+// Author  : Dineshkumar M
+// ============================================================
+
 #include <cctype>
 #include <fstream>
 #include <iomanip>
