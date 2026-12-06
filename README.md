@@ -70,6 +70,11 @@ Pipe-delimited (`|`) plain-text files allow names with spaces while remaining ea
 5. **View All Bookings** — Display all persisted booking records loaded from `bookings.txt`.
 6. **Exit System** — Exit the application cleanly.
 
-## Author
+## 👨‍💻 Author and Internship Information
 
-- **Dineshkumar M** — [GitHub (@dinesh37518)](https://github.com/dinesh37518)
+- **Author:** [@dinesh37518](https://github.com/dinesh37518)
+- **GitHub Profile:** https://github.com/dinesh37518
+- **Project:** Hotel Management System
+- **Internship:** C++ Programming Internship
+- **Organization:** VirtualWorks
+- **Programming Language:** C++
